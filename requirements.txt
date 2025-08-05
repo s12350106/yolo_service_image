@@ -4,8 +4,4 @@ opencv-python
 fastapi
 uvicorn[standard]
 python-multipart
-redis
-aioredis
-celery
-asyncio-throttle
 numpy==1.26.4
